@@ -2,7 +2,7 @@ Here you will be able to find links to all tool user guides.
 
 ## Spawner tools
 
-Item spawner
+[Item spawner](https://github.com/ScalarVector1/DragonLens/wiki/Item-spawner)
 
 NPC spawner
 
