@@ -5,7 +5,7 @@ the **Item spawner** tool allows you to spawn any item from the game instantly. 
 When you first open the item editor, you will see a browser window appear. This window is broken up into 4 main parts.
 
 ### Item list:
- The item list is the main part of the item spawner. It contains a grid of buttons, each with an associated item. You can interact with these buttons in various ways to spawn items.
+The item list is the main part of the item spawner. It contains a grid of buttons, each with an associated item. You can interact with these buttons in various ways to spawn items.
 
 **Left clicking** with an empty cursor will put a full stack of that item on your cursor
 
@@ -18,15 +18,15 @@ When you first open the item editor, you will see a browser window appear. This 
 **Shift-right clicking** will spawn a single item of that type ontop of you
 
 
-###Search bar:
+### Search bar:
 The search bar allows you to search for items by name. Click on the search bar to select it, then type the name of the item you want to search for. The item list will update to show only items with your search term in their name as you type.
 
 
-###List view button: 
+### List view button: 
 This button can be pressed to transiton the browser into list view mode. In this mode, the item list will display items as a list with their names displayed instead of a grid of icons. You can click this button again to toggle back to icons.
 
 
-###Filter button and filter panel:
+### Filter button and filter panel:
 You can click the filter button to expand the filter panel. From the filter panel, you can click on the various filter icons to apply filters to the item browser. The item grid will update in real time to show only items that pass through all of your selected filters. Filters include:
 
 **Mod filters** - Only items from the selected mod will be shown. One is generated for each mod you have loaded that adds at least 1 item.
