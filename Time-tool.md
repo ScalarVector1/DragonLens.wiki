@@ -16,7 +16,7 @@ The time slider is the main feature of the time tool. You can click and drag to 
 
 ### Time pause/play button ![TimePause](https://user-images.githubusercontent.com/5168952/224815195-c50cd75a-24ba-4d63-8fae-a0080761864a.png) ![TimePlay](https://user-images.githubusercontent.com/5168952/224816126-818356aa-0524-4446-95fe-fc0498c41751.png)
 
-The time pause button allows you to stop time! While active, time wont progress normally. Additionally, if you save and leave, the time will be set back to the frozen time when you come back automatically!
+The time pause/play button allows you to stop time! While active, time wont progress normally. Additionally, if you save and leave, the time will be set back to the frozen time when you come back automatically! To resume time, simply press it again.
 
 
 ### Moon phase buttons ![TimeMoon](https://user-images.githubusercontent.com/5168952/224815333-84ce3f79-97ac-4f94-bb8c-9a107ef057ef.png)
