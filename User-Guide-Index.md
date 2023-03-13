@@ -44,7 +44,7 @@ Tile painter
 
 Spawn rate adjuster
 
-Time adjuster
+[Time tool](https://github.com/ScalarVector1/DragonLens/wiki/Time-tool)
 
 Weather adjuster
 
